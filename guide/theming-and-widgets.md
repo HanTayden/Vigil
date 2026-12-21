@@ -7,7 +7,7 @@
 | Theme packs | 13 | `themes\*.theme.toml` |
 | Lua widgets | 14 | `widgets\vg_*\manifest.toml` + `widget.lua` |
 | Window scripts | 7 | `scripts\*.lua` (disabled by default) |
-| Preset layouts | 3 | `layouts\*.layout.toml`: Classic / Modern, Glass, Tiling |
+| Preset layouts | 3 | `layouts\*.layout.toml`: Glass, Classic, Tiling |
 | Built-in panel widgets | 20 | Start, Open Windows, System Tray, Clock, Media, Workspaces, … |
 
 Bundled Lua widgets: Weather, Media Player, Pomodoro, Quick Notes, World Clock, Network Speed, Disk Health,

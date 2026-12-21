@@ -6,7 +6,12 @@
 
 # Vigil — Zero-Injection Windows Desktop Shell
 
-**A portable, fully customizable desktop shell for Windows (panels, dock, launcher, Lua widgets, themes) that never injects into `explorer.exe` and can run with 0% GPU.**
+**Rebuild your Windows desktop without touching `explorer.exe`.**
+
+Vigil is a portable desktop shell written in Rust. It draws its own panels, dock, app drawer, tiling and widgets as a
+normal user process, with no DLL injection and no telemetry. The Windows taskbar is hidden, not killed: **Ctrl+Q**
+brings it back in ~365 ms; if Vigil crashes, a separate **watchdog** restores it, and `Explorer_Kurtar.bat` is
+in the ZIP as a last resort.
 
 <p align="center">
   <a href="https://github.com/HanTayden/Vigil/releases"><img alt="Release" src="https://img.shields.io/github/v/release/HanTayden/Vigil?include_prereleases&label=Release"></a>
@@ -15,13 +20,21 @@
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6">
   <img alt="Architecture" src="https://img.shields.io/badge/Architecture-Zero%20Injection-2ea44f">
   <img alt="Software Mode" src="https://img.shields.io/badge/Software%20Mode-0%25%20GPU-8250df">
-  <img alt="Tests" src="https://img.shields.io/badge/Tests-399%20Passing-brightgreen">
+  <img alt="Tests" src="https://img.shields.io/badge/Tests-408%20Passing-brightgreen">
 </p>
+
+- **0% GPU software mode** (tiny-skia): ~55.6 MB working set, 16.3 MB private. A wgpu mode adds transparency.
+- **3 layouts** (Glass, Classic, Tiling), **13 themes**, **34 widgets** (20 built-in + 14 sandboxed Lua), **7 window scripts**
+- **12.9 MB portable ZIP**: no installer, no admin rights, **no telemetry**. English & Turkish UI.
+- **408 unit tests passing**, 46/46 built-in self-checks (`shell_ui.exe --self-test`)
+- **Closed-source core, free to use**, personal or commercial.
 
 <!-- DROP REAL SCREENSHOTS HERE: assets/screenshots/hero.png (full desktop: panel + dock + widgets) -->
 
-> **Status: 0.7.0-beta.** Free to use. Tested only on a trimmed Windows 11 26H1 build so far. The binary is
-> **not code-signed**, so Windows SmartScreen will warn you on first launch. See [Security & Transparency](#security--transparency).
+> **Status: 0.7.0-beta.** Tested only on a trimmed Windows 11 26H1 build so far, and the binary is
+> **not code-signed**, so SmartScreen will warn on first launch. **If you run stock Windows 10 or 11, your
+> [test report](https://github.com/HanTayden/Vigil/issues/new?template=bug_report.yml) is the most useful thing you
+> can give this project.** Start with `shell_ui.exe --keep-taskbar`. See [Security & Transparency](#security--transparency).
 
 ---
 
@@ -100,7 +113,7 @@ The release package contains:
 | Theme packs | 13 | `themes\*.theme.toml` (installable/exportable as `.vgtheme`) |
 | Bundled Lua widgets | 14 | `widgets\vg_*\` (installable/exportable as `.vgwidget`) |
 | Sample window scripts | 7 | `scripts\*.lua` (off by default) |
-| Preset layouts | 3 | `layouts\*.layout.toml` (Classic / Modern, Glass, Tiling) |
+| Preset layouts | 3 | `layouts\*.layout.toml` (Glass, Classic, Tiling) |
 
 Plus 5 built-in color presets in *Settings → Appearance & Theme*.
 
@@ -110,6 +123,15 @@ installing. Share your creations in the [Plugin Showcase](https://github.com/Han
 `.vgwidget` / `.vgtheme` packages belong to their authors.
 
 See [guide/theming-and-widgets.md](guide/theming-and-widgets.md).
+
+## Common Questions
+
+| Question | Answer |
+|---|---|
+| **Is an unsigned exe safe?** | v0.7.0-beta isn't code-signed yet, so the SmartScreen warning is expected. Verify the ZIP with `SHA256SUMS.txt` and run `shell_ui.exe --self-test` to see the 46 diagnostic checks on your own machine. |
+| **Is it a keylogger?** | It uses two low-level hooks: the keyboard hook only matches your shortcuts, the mouse hook only detects a right-click on the empty desktop. Keystrokes are never stored, logged or sent. See [guide/safety-and-hooks.md](guide/safety-and-hooks.md). |
+| **Will I lose my taskbar?** | No. The Windows taskbar is only hidden: Ctrl+Q brings it back in ~365 ms, and the watchdog restores it if Vigil crashes. `Explorer_Kurtar.bat` in the ZIP does the same in one click. |
+| **Why use it if it isn't open source?** | The core is closed source but free for personal and commercial use, with documented hooks and network behaviour. The themes and widgets you make are open files that belong to you. |
 
 ## Security & Transparency
 

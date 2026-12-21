@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vigil: Zero-Injection Windows Desktop Shell (Taskbar, Dock, Launcher, Lua Widgets)</title>
-<meta name="description" content="Vigil is a free, portable Windows 11 desktop shell with its own panels, dock, app launcher, tiling and sandboxed Lua widgets. It never injects into explorer.exe and has a 0% GPU software renderer. English and Turkish UI.">
-<meta name="keywords" content="windows desktop shell, windows 11 customization, windows ricing, taskbar replacement, dock, app launcher, desktop widgets, lua widgets, tiling window manager, portable, zero gpu">
-<link rel="canonical" href="https://HanTayden.github.io/Vigil/">
+<title>Vigil: Rebuild your Windows desktop without touching explorer.exe</title>
+<meta name="description" content="Vigil is a free, portable Windows desktop shell written in Rust: own panels, dock, app drawer, tiling and Lua widgets with zero explorer.exe injection. 0% GPU software mode (~55.6 MB), crash-safe watchdog, 12.9 MB ZIP, no telemetry.">
+<meta name="keywords" content="windows desktop shell, windows 11 customization, windows ricing, taskbar replacement, dock, app launcher, desktop widgets, lua widgets, tiling window manager, portable, zero gpu, no injection, rust">
+<link rel="canonical" href="https://hantayden.github.io/Vigil/">
 <meta name="theme-color" content="#0f172a">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vigil">
-<meta property="og:title" content="Vigil: Zero-Injection Windows Desktop Shell">
-<meta property="og:description" content="Own panels, dock, launcher, tiling and Lua widgets for Windows 11. No explorer.exe injection, 0% GPU software mode, portable, no telemetry.">
-<meta property="og:url" content="https://HanTayden.github.io/Vigil/">
+<meta property="og:title" content="Vigil: Rebuild your Windows desktop without touching explorer.exe">
+<meta property="og:description" content="Portable Rust desktop shell: panels, dock, app drawer, tiling and Lua widgets. Zero injection, 0% GPU mode (~55.6 MB), crash-safe watchdog, no telemetry. Free beta.">
+<meta property="og:url" content="https://hantayden.github.io/Vigil/">
 <meta property="og:image" content="https://hantayden.github.io/Vigil/banner.png">
 <meta property="og:image:width" content="1344">
 <meta property="og:image:height" content="756">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Vigil: Zero-Injection Windows Desktop Shell">
-<meta name="twitter:description" content="Own panels, dock, launcher, tiling and Lua widgets for Windows 11. No injection, 0% GPU mode, portable.">
+<meta name="twitter:title" content="Vigil: Rebuild your Windows desktop without touching explorer.exe">
+<meta name="twitter:description" content="Portable Rust desktop shell. Zero injection, 0% GPU mode (~55.6 MB), crash-safe watchdog, 12.9 MB ZIP, no telemetry.">
 <meta name="twitter:image" content="https://hantayden.github.io/Vigil/banner.png">
 
 <link rel="stylesheet" href="styles.css">
@@ -37,8 +37,10 @@
   "processorRequirements": "x64",
   "isAccessibleForFree": true,
   "inLanguage": ["en", "tr"],
-  "description": "Free, portable Windows desktop shell with panels, dock, app launcher, tiling and sandboxed Lua widgets. Never injects into explorer.exe.",
-  "url": "https://HanTayden.github.io/Vigil/",
+  "description": "Free, portable Windows desktop shell written in Rust with panels, dock, app drawer, tiling and sandboxed Lua widgets. Never injects into explorer.exe; 0% GPU software mode; no telemetry.",
+  "url": "https://hantayden.github.io/Vigil/",
+  "fileSize": "12.9 MB",
+  "license": "https://github.com/HanTayden/Vigil/blob/main/LICENSE.md",
   "downloadUrl": "https://github.com/HanTayden/Vigil/releases/latest",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
@@ -55,13 +57,13 @@
     </span>
   </nav>
   <img class="banner" src="banner.png" width="1344" height="756" alt="Vigil — Zero-Injection Windows Desktop Shell: Glass, Classic and Tiling layouts">
-  <h1>The zero-injection desktop shell for Windows</h1>
-  <p class="lead">Your own panels, dock, launcher, tiling and Lua widgets. Explorer stays untouched, and the software renderer uses 0% GPU.</p>
+  <h1>Rebuild your Windows desktop without touching explorer.exe</h1>
+  <p class="lead">A portable Rust desktop shell with its own panels, dock, app drawer, tiling and Lua widgets. The software mode uses 0% GPU and ~55.6 MB; Ctrl+Q brings your taskbar back in ~365 ms.</p>
   <p class="cta">
     <a class="btn primary" href="https://github.com/HanTayden/Vigil/releases/latest">Download v0.7.0-beta</a>
     <a class="btn" href="https://github.com/HanTayden/Vigil/blob/main/guide/getting-started.md">Getting started</a>
   </p>
-  <p class="note">Free · Portable · Windows 11 x64 · English &amp; Türkçe · Unsigned beta: verify the SHA-256</p>
+  <p class="note">Free · 12.9 MB portable ZIP · No telemetry · English &amp; Türkçe · 408 tests passing<br>Unsigned beta: verify the SHA-256 and start with <code>shell_ui.exe --keep-taskbar</code></p>
 </header>
 
 <main>
@@ -70,23 +72,23 @@
   <section class="grid">
     <article>
       <h2>No injection</h2>
-      <p>Runs as a normal process. The Windows taskbar is hidden, never killed, and a watchdog brings it back if anything goes wrong.</p>
+      <p>Runs as a normal process with no DLL injection. The Windows taskbar is only hidden: Ctrl+Q brings it back in ~365 ms, a separate watchdog restores it after a crash, and Explorer_Kurtar.bat is in the ZIP.</p>
     </article>
     <article>
       <h2>0% GPU mode</h2>
-      <p>The tiny-skia software renderer measured 0% GPU and ~55.6 MB working set on the developer's machine. You can switch to wgpu for transparency.</p>
+      <p>The tiny-skia software renderer measured 0% GPU, ~55.6 MB working set and 16.3 MB private on the developer's machine. Switch to wgpu for transparency.</p>
     </article>
     <article>
-      <h2>Panels, dock &amp; launcher</h2>
-      <p>20 built-in panel widgets, an App Drawer, a Runner (Alt+Space) and 3 preset layouts: Classic / Modern, Glass and Tiling.</p>
+      <h2>Glass, Classic, Tiling</h2>
+      <p>3 preset layouts, an App Drawer, a Runner (Alt+Space) and 7 window scripts for tiling and window rules.</p>
     </article>
     <article>
-      <h2>Lua widgets</h2>
-      <p>14 bundled sandboxed Lua widgets. Network access is per host and declared in the manifest, and you see the permissions before installing.</p>
+      <h2>34 widgets</h2>
+      <p>20 built-in panel widgets plus 14 sandboxed Lua widgets. Network access is per host and declared in the manifest; you see it before installing.</p>
     </article>
     <article>
-      <h2>Themes</h2>
-      <p>13 theme packs with live reload and 9-slice textures. Share them as .vgtheme packages.</p>
+      <h2>13 themes</h2>
+      <p>Theme packs with live reload and 9-slice textures. Share them as open .vgtheme / .vgwidget packages.</p>
     </article>
     <article>
       <h2>No telemetry</h2>
@@ -97,7 +99,8 @@
   <section class="limits">
     <h2>Honest limitations</h2>
     <ul>
-      <li>Beta. So far tested only on a trimmed Windows 11 26H1; Windows 10 is untested.</li>
+      <li>Beta. So far tested only on a trimmed Windows 11 26H1. <a href="https://github.com/HanTayden/Vigil/issues/new?template=bug_report.yml">Stock Windows 10/11 test reports</a> are very welcome.</li>
+      <li>HD/4K MP4 video wallpapers are expensive (20–37% CPU, 10–25% avg GPU).</li>
       <li>The binary is not code-signed yet, so SmartScreen will warn.</li>
       <li>Closed-source core; free for personal and commercial use.</li>
       <li>Some secondary screens are still partly Turkish.</li>

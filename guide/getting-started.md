@@ -37,7 +37,7 @@ Trial mode that keeps the Windows taskbar visible:
 items update after restart.
 
 ## 5. Pick a layout
-*Settings → Appearance & Theme* → Preset Layouts: **Classic / Modern**, **Glass** or **Tiling**.
+*Settings → Appearance & Theme* → Preset Layouts: **Glass**, **Classic** or **Tiling**.
 
 ## 6. Essential shortcuts
 

@@ -7,7 +7,7 @@ Planned files (referenced by `<!-- DROP REAL SCREENSHOTS HERE -->` comments in t
 | File | What to capture |
 |---|---|
 | `hero.png` | Full desktop: panel, dock and a few desktop widgets |
-| `panels-dock.png` | Classic / Modern and Glass layouts side by side |
+| `panels-dock.png` | Glass and Classic layouts side by side |
 | `launcher.png` | Start menu / App Drawer and the Runner (Alt+Space) |
 | `themes.png` | Settings → Appearance & Theme with a few theme packs |
 | `widgets.png` | Bundled Lua widgets (weather, media player, pomodoro…) |
