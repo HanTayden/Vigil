@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest an idea or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The core is closed source, so code PRs aren't accepted, but ideas are very welcome.
+        For open-ended discussion, consider Discussions → Ideas instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds you've tried
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Panels / taskbar
+        - Dock
+        - Start menu / App Drawer / Runner
+        - Tiling / window management
+        - Widgets / Lua API
+        - Themes / layouts
+        - Settings
+        - Translation (EN/TR)
+        - Performance
+        - Other

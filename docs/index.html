@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigil: Zero-Injection Windows Desktop Shell (Taskbar, Dock, Launcher, Lua Widgets)</title>
+<meta name="description" content="Vigil is a free, portable Windows 11 desktop shell with its own panels, dock, app launcher, tiling and sandboxed Lua widgets. It never injects into explorer.exe and has a 0% GPU software renderer. English and Turkish UI.">
+<meta name="keywords" content="windows desktop shell, windows 11 customization, windows ricing, taskbar replacement, dock, app launcher, desktop widgets, lua widgets, tiling window manager, portable, zero gpu">
+<link rel="canonical" href="https://HanTayden.github.io/Vigil/">
+<meta name="theme-color" content="#0f172a">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vigil">
+<meta property="og:title" content="Vigil: Zero-Injection Windows Desktop Shell">
+<meta property="og:description" content="Own panels, dock, launcher, tiling and Lua widgets for Windows 11. No explorer.exe injection, 0% GPU software mode, portable, no telemetry.">
+<meta property="og:url" content="https://HanTayden.github.io/Vigil/">
+<meta property="og:image" content="https://raw.githubusercontent.com/HanTayden/Vigil/main/assets/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vigil: Zero-Injection Windows Desktop Shell">
+<meta name="twitter:description" content="Own panels, dock, launcher, tiling and Lua widgets for Windows 11. No injection, 0% GPU mode, portable.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/HanTayden/Vigil/main/assets/social-preview.png">
+
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Vigil",
+  "softwareVersion": "0.7.0-beta",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Desktop shell",
+  "operatingSystem": "Windows 11",
+  "processorRequirements": "x64",
+  "isAccessibleForFree": true,
+  "inLanguage": ["en", "tr"],
+  "description": "Free, portable Windows desktop shell with panels, dock, app launcher, tiling and sandboxed Lua widgets. Never injects into explorer.exe.",
+  "url": "https://HanTayden.github.io/Vigil/",
+  "downloadUrl": "https://github.com/HanTayden/Vigil/releases/latest",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+</head>
+<body>
+<header class="hero">
+  <nav class="top">
+    <span class="logo">Vigil</span>
+    <span class="links">
+      <a href="https://github.com/HanTayden/Vigil">GitHub</a>
+      <a href="https://github.com/HanTayden/Vigil/tree/main/guide">Guides</a>
+      <a href="https://github.com/HanTayden/Vigil/discussions">Community</a>
+    </span>
+  </nav>
+  <h1>The zero-injection desktop shell for Windows</h1>
+  <p class="lead">Your own panels, dock, launcher, tiling and Lua widgets. Explorer stays untouched, and the software renderer uses 0% GPU.</p>
+  <p class="cta">
+    <a class="btn primary" href="https://github.com/HanTayden/Vigil/releases/latest">Download v0.7.0-beta</a>
+    <a class="btn" href="https://github.com/HanTayden/Vigil/blob/main/guide/getting-started.md">Getting started</a>
+  </p>
+  <p class="note">Free · Portable · Windows 11 x64 · English &amp; Türkçe · Unsigned beta: verify the SHA-256</p>
+</header>
+
+<main>
+  <!-- DROP REAL SCREENSHOTS HERE: add <img> tags only when real screenshots exist in assets/screenshots/ -->
+
+  <section class="grid">
+    <article>
+      <h2>No injection</h2>
+      <p>Runs as a normal process. The Windows taskbar is hidden, never killed, and a watchdog brings it back if anything goes wrong.</p>
+    </article>
+    <article>
+      <h2>0% GPU mode</h2>
+      <p>The tiny-skia software renderer measured 0% GPU and ~55.6 MB working set on the developer's machine. You can switch to wgpu for transparency.</p>
+    </article>
+    <article>
+      <h2>Panels, dock &amp; launcher</h2>
+      <p>20 built-in panel widgets, an App Drawer, a Runner (Alt+Space) and 3 preset layouts: Classic / Modern, Glass and Tiling.</p>
+    </article>
+    <article>
+      <h2>Lua widgets</h2>
+      <p>14 bundled sandboxed Lua widgets. Network access is per host and declared in the manifest, and you see the permissions before installing.</p>
+    </article>
+    <article>
+      <h2>Themes</h2>
+      <p>13 theme packs with live reload and 9-slice textures. Share them as .vgtheme packages.</p>
+    </article>
+    <article>
+      <h2>No telemetry</h2>
+      <p>No analytics, accounts or auto-update. The network is only used by widgets and features you enable.</p>
+    </article>
+  </section>
+
+  <section class="limits">
+    <h2>Honest limitations</h2>
+    <ul>
+      <li>Beta. So far tested only on a trimmed Windows 11 26H1; Windows 10 is untested.</li>
+      <li>The binary is not code-signed yet, so SmartScreen will warn.</li>
+      <li>Closed-source core; free for personal and commercial use.</li>
+      <li>Some secondary screens are still partly Turkish.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Vigil © its author. <a href="https://github.com/HanTayden/Vigil/blob/main/LICENSE.md">License</a> · <a href="https://github.com/HanTayden/Vigil/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/HanTayden/Vigil/blob/main/README.tr.md">Türkçe</a></p>
+</footer>
+</body>
+</html>

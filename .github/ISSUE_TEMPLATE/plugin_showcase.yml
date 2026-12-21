@@ -1,0 +1,63 @@
+name: Plugin / theme showcase
+description: Share a .vgwidget, .vgtheme, layout or window script you made
+title: "[Showcase] "
+labels: ["showcase"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your content stays yours. Please state its license below.
+        Only share files you created or have the right to share. Never include executables.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Widget (.vgwidget)
+        - Theme package (.vgtheme)
+        - Layout (.layout.toml)
+        - Window script (.lua)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Download link
+      description: Your own repo/release, or attach the file to this issue.
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Permissions and network hosts (widgets)
+      description: "Copy `permissions` and `hosts` from manifest.toml."
+      render: toml
+  - type: input
+    id: license
+    attributes:
+      label: License of your content
+      placeholder: "e.g. MIT, CC-BY-4.0, all rights reserved"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag and drop a real screenshot here.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I made this content (or have permission to share it) and it contains no executables.
+          required: true

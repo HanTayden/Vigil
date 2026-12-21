@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & help
+    url: https://github.com/HanTayden/Vigil/discussions/categories/q-a
+    about: Ask usage questions in Discussions.
+  - name: Security vulnerability
+    url: https://github.com/HanTayden/Vigil/security/advisories/new
+    about: Report security issues privately. Please don't open a public issue.
+  - name: Getting started guide
+    url: https://github.com/HanTayden/Vigil/blob/main/guide/getting-started.md
+    about: Installation, recovery and shortcuts.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Vigil — Zero-Injection Windows Desktop Shell">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1116"/>
+      <stop offset="1" stop-color="#1B2230"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4C8DFF"/>
+      <stop offset="1" stop-color="#9B6BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <text x="640" y="260" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="140" font-weight="700" fill="#FFFFFF">Vigil</text>
+  <rect x="560" y="290" width="160" height="6" rx="3" fill="url(#acc)"/>
+  <text x="640" y="360" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" fill="#C9D1DC">Zero-Injection Windows Desktop Shell</text>
+  <text x="640" y="420" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" fill="#8B96A5">Panels · Dock · Launcher · Lua widgets · Themes · 0% GPU mode</text>
+  <rect x="440" y="500" width="400" height="70" rx="22" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <g fill="#FFFFFF" fill-opacity="0.55">
+    <rect x="468" y="514" width="42" height="42" rx="11"/>
+    <rect x="530" y="514" width="42" height="42" rx="11"/>
+    <rect x="592" y="514" width="42" height="42" rx="11"/>
+    <rect x="654" y="514" width="42" height="42" rx="11" fill="url(#acc)" fill-opacity="1"/>
+    <rect x="716" y="514" width="42" height="42" rx="11"/>
+    <rect x="778" y="514" width="42" height="42" rx="11"/>
+  </g>
+</svg>
