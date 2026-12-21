@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Vigil Shell</title>
+<meta name="description" content="Privacy policy for Vigil Shell: no telemetry, no keystroke logging, network only for optional HTTPS widgets and the off-by-default picture-of-the-day wallpaper.">
+<link rel="canonical" href="https://hantayden.github.io/Vigil/privacy.html">
+<meta name="theme-color" content="#0f172a">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .doc { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  .doc h1 { max-width: none; font-size: 2rem; text-align: left; margin-bottom: .25rem; }
+  .doc h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  .doc p, .doc li { color: #cbd5e1; }
+  .doc table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+  .doc th, .doc td { border: 1px solid var(--border); padding: .5rem .7rem; text-align: left; vertical-align: top; }
+  .doc th { background: var(--panel); }
+  .doc code { background: var(--panel); padding: .1rem .35rem; border-radius: 4px; }
+  .meta { color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<header class="hero" style="padding-bottom:1rem">
+  <nav class="top" style="margin-bottom:0">
+    <a class="logo" href="./" style="color:inherit;text-decoration:none">Vigil</a>
+    <span class="links">
+      <a href="https://github.com/HanTayden/Vigil">GitHub</a>
+      <a href="#tr">Türkçe</a>
+    </span>
+  </nav>
+</header>
+
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Vigil Shell (package <code>HanTayden.VigilShell</code>) · Version 0.7.0 · Effective 21 December 2026</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li><b>No telemetry, analytics, crash upload, advertising or tracking.</b></li>
+    <li><b>No account</b> and no sign-in.</li>
+    <li><b>No personal data is collected, sold or shared</b> by the developer. Vigil has no server of its own.</li>
+    <li>Keyboard and mouse hooks are used only for shortcuts and the desktop right-click menu. <b>Keystrokes are never recorded.</b></li>
+    <li>The network is used only by optional features you turn on, over HTTPS.</li>
+  </ul>
+
+  <h2>Data stored on your device</h2>
+  <p>Vigil stores its settings locally in <code>%APPDATA%\Vigil\</code> (for example <code>prefs.json</code>,
+  <code>layout.json</code>, <code>theme.json</code>, widgets, scripts, themes and local log files such as
+  <code>watchdog.log</code>). These files never leave your device unless you copy or share them yourself.
+  Clipboard history, notes and similar widget data are also stored only locally. You can delete all of it by removing
+  that folder or uninstalling the app.</p>
+
+  <h2>Keyboard and mouse hooks</h2>
+  <table>
+    <tr><th>Hook</th><th>Purpose</th><th>What is kept</th></tr>
+    <tr><td><code>WH_KEYBOARD_LL</code></td><td>Global shortcuts you configure (for example Win key, Alt+Space, magnifier keys).</td><td>Nothing. Each key event is only compared with your shortcut table in memory and then released.</td></tr>
+    <tr><td><code>WH_MOUSE_LL</code></td><td>Detecting a right-click on the empty desktop to open Vigil's desktop menu.</td><td>Nothing. Mouse events are not stored or transmitted.</td></tr>
+  </table>
+  <p>Both hooks run inside Vigil's own process. Vigil does not inject code into <code>explorer.exe</code> or any other process.</p>
+
+  <h2>Network access</h2>
+  <p>Vigil makes no network requests on its own. Network is used only when you enable one of these features:</p>
+  <table>
+    <tr><th>Feature</th><th>Default</th><th>Destination</th></tr>
+    <tr><td>Weather widget</td><td>Off until added</td><td><code>api.open-meteo.com</code></td></tr>
+    <tr><td>Currency &amp; Crypto widget</td><td>Off until added</td><td><code>api.frankfurter.app</code>, <code>api.frankfurter.dev</code>, <code>api.coingecko.com</code></td></tr>
+    <tr><td>Headline Reader (RSS) widget</td><td>Off until added</td><td><code>feeds.bbci.co.uk</code>, <code>aa.com.tr</code>, <code>hnrss.org</code></td></tr>
+    <tr><td>Network Speed widget</td><td>Off until added</td><td>ICMP ping to <code>1.1.1.1</code></td></tr>
+    <tr><td>Picture-of-the-day wallpaper</td><td><b>Off</b></td><td>Bing, NASA APOD or Wikimedia (your choice)</td></tr>
+    <tr><td>Third-party Lua widgets you install</td><td>Off until installed</td><td>Only HTTPS hosts declared in the widget manifest, shown to you before installing</td></tr>
+  </table>
+  <p>These requests go directly from your device to those services and are subject to their own privacy policies.
+  They contain only what the request needs (for example a city or currency code you set). The developer does not
+  receive them. Web-search prefixes in the Runner only open your default browser.</p>
+
+  <h2>Children</h2>
+  <p>Vigil does not knowingly collect any data from anyone, including children.</p>
+
+  <h2>Licence</h2>
+  <p>Vigil is free, closed-source software. Free for personal and commercial use; see the
+  <a href="https://github.com/HanTayden/Vigil/blob/main/LICENSE.md">licence</a>.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the updated version is published on this page with a new effective date.
+  Questions: open an issue at <a href="https://github.com/HanTayden/Vigil/issues">github.com/HanTayden/Vigil/issues</a>
+  or report privately via <a href="https://github.com/HanTayden/Vigil/security/advisories/new">GitHub security advisories</a>.</p>
+
+  <hr style="border-color:var(--border);margin:3rem 0 2rem">
+
+  <h1 id="tr" lang="tr">Gizlilik Politikası</h1>
+  <div lang="tr">
+  <p class="meta">Vigil Shell · Sürüm 0.7.0 · Yürürlük: 21 Aralık 2026</p>
+  <ul>
+    <li><b>Telemetri, analitik, çökme raporu gönderimi, reklam ve izleme yoktur.</b> Hesap ya da oturum açma yoktur.</li>
+    <li>Geliştirici hiçbir kişisel veri <b>toplamaz, satmaz ve paylaşmaz</b>; Vigil'in kendi sunucusu yoktur.</li>
+    <li>Ayarlar yalnızca cihazınızda, <code>%APPDATA%\Vigil\</code> altında tutulur.</li>
+    <li><code>WH_KEYBOARD_LL</code> yalnızca tanımladığınız genel kısayollar, <code>WH_MOUSE_LL</code> yalnızca boş masaüstüne
+      sağ tık menüsü için kullanılır. <b>Tuş vuruşları kaydedilmez, saklanmaz, gönderilmez.</b></li>
+    <li>Ağ yalnızca sizin eklediğiniz isteğe bağlı widget'lar (yalnızca HTTPS ve manifestte bildirilen adresler) ve
+      varsayılan olarak kapalı "günün resmi" duvar kâğıdı tarafından kullanılır.</li>
+    <li>Vigil ücretsiz, kapalı kaynaklı bir yazılımdır.</li>
+  </ul>
+  </div>
+</main>
+
+<footer>
+  <p><a href="./">Vigil</a> · <a href="https://github.com/HanTayden/Vigil/blob/main/LICENSE.md">License</a> · <a href="https://github.com/HanTayden/Vigil/blob/main/SECURITY.md">Security</a></p>
+</footer>
+</body>
+</html>
