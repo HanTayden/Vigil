@@ -32,6 +32,16 @@ nav.top {
 .logo { font-weight: 700; font-size: 1.25rem; letter-spacing: .04em; }
 nav.top .links a { margin-left: 1.25rem; text-decoration: none; color: var(--muted); }
 nav.top .links a:hover { color: var(--text); }
+.banner {
+  display: block;
+  width: 100%;
+  max-width: 1280px;
+  height: auto;
+  margin: -1.5rem auto 2.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
+}
 h1 { font-size: clamp(1.8rem, 4.5vw, 3rem); margin: 0 auto .75rem; max-width: 18ch; line-height: 1.15; }
 .lead { color: var(--muted); font-size: 1.15rem; max-width: 46rem; margin: 0 auto 2rem; }
 .cta { display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; }
