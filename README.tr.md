@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Vigil — Enjeksiyonsuz Windows Masaüstü Kabuğu" width="100%">
+  <img src="assets/banner.png" alt="Vigil — Enjeksiyonsuz Windows Masaüstü Kabuğu: Glass, Classic ve Tiling düzenleri" width="100%">
 </p>
 
 <p align="center"><a href="README.md">English</a> | <b>Türkçe</b></p>

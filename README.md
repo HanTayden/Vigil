@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Vigil — Zero-Injection Windows Desktop Shell" width="100%">
+  <img src="assets/banner.png" alt="Vigil — Zero-Injection Windows Desktop Shell: Glass, Classic and Tiling layouts" width="100%">
 </p>
 
 <p align="center"><b>English</b> | <a href="README.tr.md">Türkçe</a></p>
