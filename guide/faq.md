@@ -2,6 +2,10 @@
 
 **Is Vigil free?**
 Yes. Free for personal and commercial use. It is closed-source freeware; see [LICENSE.md](../LICENSE.md).
+Some extra layouts, themes and widgets need a Pro license key: [what is free and what is Pro](../README.md#free-and-pro).
+
+**I used a Glass/Classic layout or a theme from 0.7 that is now Pro. What happens?**
+Without a key Vigil starts with the free default. Your files stay in place and work again once Pro is active.
 
 **Is it open source?**
 No. The core is closed source. This repository hosts releases, docs, the website and community templates.
@@ -36,8 +40,7 @@ Yes. On first run `%APPDATA%\YineYeniden` is copied to `%APPDATA%\Vigil`; the ol
 Yes, in Lua. See [theming-and-widgets.md](theming-and-widgets.md).
 
 **Is the UI in English?**
-English and Turkish are supported (*Settings → General → Dil / Language*). Some secondary screens are still
-partly Turkish; reports are welcome.
+English and Turkish are supported (*Settings → General → Dil / Language*).
 
 **Does it support multiple monitors?**
 Panels can be assigned per monitor in *Settings → Panels*.

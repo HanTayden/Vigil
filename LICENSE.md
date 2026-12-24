@@ -8,7 +8,7 @@ This is **not** an open-source license (it is not MIT, GPL, Apache or similar).
 
 ## 1. Permission to use
 You may download, install and use Vigil free of charge on any number of your own devices, for personal or
-commercial purposes.
+commercial purposes. Some optional features ("Pro") work only with a license key.
 
 ## 2. Redistribution
 You may share the **unmodified** official release archive (`Vigil_Portable.zip`) as long as you do not charge

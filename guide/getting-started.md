@@ -17,7 +17,8 @@
 ## 2. First launch
 1. Extract the zip to a folder you own (e.g. `C:\Tools\Vigil`).
 2. Double-click `shell_ui.exe`. SmartScreen warns because the binary is unsigned: *More info → Run anyway*.
-3. Settings are created in `%APPDATA%\Vigil\`. Bundled widgets and sample scripts are copied there if missing.
+3. Settings are created in `%APPDATA%\Vigil\`. Bundled themes, layouts, widgets and sample scripts are copied to
+   `Documents\Vigil\` if missing.
 
 Trial mode that keeps the Windows taskbar visible:
 ```powershell
@@ -37,7 +38,7 @@ Trial mode that keeps the Windows taskbar visible:
 items update after restart.
 
 ## 5. Pick a layout
-*Settings → Appearance & Theme* → Preset Layouts: **Glass**, **Classic** or **Tiling**.
+*Settings → Desktop layout*: **Tiling** is free; Glass, Classic / Modern, Centered, Floating Panel, Side Dock and Minimal are Pro.
 
 ## 6. Essential shortcuts
 
@@ -62,4 +63,4 @@ If anything goes wrong: double-click `Explorer_Kurtar.bat` or run `shell_ui.exe 
 Logs: `%APPDATA%\Vigil\watchdog.log`.
 
 ## 9. Uninstall
-Quit Vigil (Ctrl+Q), delete its folder, optionally delete `%APPDATA%\Vigil`.
+Quit Vigil (Ctrl+Q), delete its folder, optionally delete `%APPDATA%\Vigil` and `Documents\Vigil`.

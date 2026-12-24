@@ -33,7 +33,7 @@
 
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="meta">Vigil Shell (package <code>HanTayden.VigilShell</code>) · Version 0.7.0 · Effective 21 December 2026</p>
+  <p class="meta">Vigil Shell (package <code>HanTayden.VigilShell</code>) · Version 0.8.0 · Effective 24 December 2026</p>
 
   <h2>Summary</h2>
   <ul>
@@ -46,10 +46,11 @@
 
   <h2>Data stored on your device</h2>
   <p>Vigil stores its settings locally in <code>%APPDATA%\Vigil\</code> (for example <code>prefs.json</code>,
-  <code>layout.json</code>, <code>theme.json</code>, widgets, scripts, themes and local log files such as
-  <code>watchdog.log</code>). These files never leave your device unless you copy or share them yourself.
+  <code>layout.json</code>, <code>theme.json</code> and local log files such as <code>watchdog.log</code>) and your themes,
+  layouts, widgets and scripts in <code>Documents\Vigil\</code>. A Pro license key, if you enter one, is stored in the same
+  settings folder and checked on your device without a network connection. These files never leave your device unless you copy or share them yourself.
   Clipboard history, notes and similar widget data are also stored only locally. You can delete all of it by removing
-  that folder or uninstalling the app.</p>
+  these two folders.</p>
 
   <h2>Keyboard and mouse hooks</h2>
   <table>
@@ -63,8 +64,9 @@
   <p>Vigil makes no network requests on its own. Network is used only when you enable one of these features:</p>
   <table>
     <tr><th>Feature</th><th>Default</th><th>Destination</th></tr>
-    <tr><td>Weather widget</td><td>Off until added</td><td><code>api.open-meteo.com</code></td></tr>
+    <tr><td>Weather and Sky widgets</td><td>Off until added</td><td><code>api.open-meteo.com</code></td></tr>
     <tr><td>Currency &amp; Crypto widget</td><td>Off until added</td><td><code>api.frankfurter.app</code>, <code>api.frankfurter.dev</code>, <code>api.coingecko.com</code></td></tr>
+    <tr><td>Exchange Rate Chart widget</td><td>Off until added</td><td><code>api.frankfurter.dev</code></td></tr>
     <tr><td>Headline Reader (RSS) widget</td><td>Off until added</td><td><code>feeds.bbci.co.uk</code>, <code>aa.com.tr</code>, <code>hnrss.org</code></td></tr>
     <tr><td>Network Speed widget</td><td>Off until added</td><td>ICMP ping to <code>1.1.1.1</code></td></tr>
     <tr><td>Picture-of-the-day wallpaper</td><td><b>Off</b></td><td>Bing, NASA APOD or Wikimedia (your choice)</td></tr>
@@ -78,7 +80,7 @@
   <p>Vigil does not knowingly collect any data from anyone, including children.</p>
 
   <h2>Licence</h2>
-  <p>Vigil is free, closed-source software. Free for personal and commercial use; see the
+  <p>Vigil is closed-source software, free for personal and commercial use, with optional Pro extras; see the
   <a href="https://github.com/HanTayden/Vigil/blob/main/LICENSE.md">licence</a>.</p>
 
   <h2>Changes and contact</h2>
@@ -90,16 +92,16 @@
 
   <h1 id="tr" lang="tr">Gizlilik Politikası</h1>
   <div lang="tr">
-  <p class="meta">Vigil Shell · Sürüm 0.7.0 · Yürürlük: 21 Aralık 2026</p>
+  <p class="meta">Vigil Shell · Sürüm 0.8.0 · Yürürlük: 24 Aralık 2026</p>
   <ul>
     <li><b>Telemetri, analitik, çökme raporu gönderimi, reklam ve izleme yoktur.</b> Hesap ya da oturum açma yoktur.</li>
     <li>Geliştirici hiçbir kişisel veri <b>toplamaz, satmaz ve paylaşmaz</b>; Vigil'in kendi sunucusu yoktur.</li>
-    <li>Ayarlar yalnızca cihazınızda, <code>%APPDATA%\Vigil\</code> altında tutulur.</li>
+    <li>Ayarlar yalnızca cihazınızda, <code>%APPDATA%\Vigil\</code> ve <code>Belgeler\Vigil\</code> altında tutulur. Pro lisans anahtarı cihazınızda, internetsiz doğrulanır.</li>
     <li><code>WH_KEYBOARD_LL</code> yalnızca tanımladığınız genel kısayollar, <code>WH_MOUSE_LL</code> yalnızca boş masaüstüne
       sağ tık menüsü için kullanılır. <b>Tuş vuruşları kaydedilmez, saklanmaz, gönderilmez.</b></li>
     <li>Ağ yalnızca sizin eklediğiniz isteğe bağlı widget'lar (yalnızca HTTPS ve manifestte bildirilen adresler) ve
       varsayılan olarak kapalı "günün resmi" duvar kâğıdı tarafından kullanılır.</li>
-    <li>Vigil ücretsiz, kapalı kaynaklı bir yazılımdır.</li>
+    <li>Vigil ücretsiz, kapalı kaynaklı bir yazılımdır; isteğe bağlı Pro ekleri vardır.</li>
   </ul>
   </div>
 </main>

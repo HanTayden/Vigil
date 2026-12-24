@@ -14,7 +14,7 @@ time; check their own docs. Corrections are welcome.
 | 0% GPU mode | ✅ software renderer | n/a | varies | varies |
 | Portable | ✅ single folder | varies | varies | varies |
 | Telemetry | ❌ none | varies | varies | varies |
-| Source | closed, free | varies | varies | varies |
+| Source | closed, free (optional Pro) | varies | varies | varies |
 
 ## When Vigil is a good fit
 - You want a fully custom desktop (panels, dock, launcher, widgets) **without** patching Explorer.

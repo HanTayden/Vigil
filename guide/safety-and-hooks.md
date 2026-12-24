@@ -35,8 +35,9 @@ features you explicitly use:
 
 | Feature | Default | Destination |
 |---|---|---|
-| Weather widget | off until added | `api.open-meteo.com` |
+| Weather and Sky widgets | off until added | `api.open-meteo.com` |
 | Currency & Crypto widget | off until added | `api.frankfurter.app`, `api.frankfurter.dev`, `api.coingecko.com` |
+| Exchange Rate Chart widget | off until added | `api.frankfurter.dev` |
 | Headline Reader (RSS) widget | off until added | `feeds.bbci.co.uk`, `aa.com.tr`, `hnrss.org` |
 | Network Speed widget | off until added | ICMP ping to `1.1.1.1` |
 | Picture-of-the-day wallpaper | **off** | Bing, NASA APOD or Wikimedia (your choice) |
@@ -51,5 +52,6 @@ Widgets and window scripts run in a restricted Lua runtime: no arbitrary file or
 per plugin, and only the host APIs granted by their declared permissions.
 
 ## Files Vigil writes
-- `%APPDATA%\Vigil\`: settings (`prefs.json`, `layout.json`, `theme.json`, …), widgets, scripts, themes, logs.
+- `%APPDATA%\Vigil\`: settings (`prefs.json`, `layout.json`, `theme.json`, …), logs.
+- `Documents\Vigil\`: your themes, layouts, widgets and scripts.
 - Folder icon changes in Vigil Files back up `desktop.ini` as `desktop.ini.vigil-bak`.
